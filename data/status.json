@@ -6,11 +6,11 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-13T13:43:37+00:00",
+      "last_check": "2026-12-13T14:54:15+00:00",
       "logs": [
-        "[13:43:03] Opening ICPPLUS home page...",
-        "[13:43:17] Selecting province 'Barcelona'...",
-        "[13:43:37] Monitor error: Message: \nStacktrace:\n#0 0x5a89ceaed08a <unknown>\n#1 0x5a89ce2e0935 <unknown>\n#2 0x5a89ce321dd1 <unknown>\n#3 0x5a89ce321fc1 <unknown>\n#4 0x5a89ce360464 <unknown>\n#5 0x5a89ce35eae3 <unknown>\n#6 0x5a89ce35e3f1 <unknown>\n#7 0x5a89ce318c27 <unknown>\n#8 0x5a89ce317f3e <unknown>\n#9 0x5a89ce318a11 <unknown>\n#10 0x5a89ceaaea3c <unknown>\n#11 0x5a89ceaad27b <unknown>\n#12 0x5a89cea97f25 <unknown>\n#13 0x5a89ceaadeaa <unknown>\n#14 0x5a89cea803e9 <unknown>\n#15 0x5a89cead6758 <unknown>\n#16 0x5a89cead68f5 <unknown>\n#17 0x5a89ceaeb922 <unknown>\n#18 0x78338a6abdeb <unknown>\n#19 0x78338a73f4dc <unknown>\n"
+        "[14:53:41] Opening ICPPLUS home page...",
+        "[14:53:55] Selecting province 'Barcelona'...",
+        "[14:54:15] Monitor error: Message: \nStacktrace:\n#0 0x586ba88b008a <unknown>\n#1 0x586ba80a3935 <unknown>\n#2 0x586ba80e4dd1 <unknown>\n#3 0x586ba80e4fc1 <unknown>\n#4 0x586ba8123464 <unknown>\n#5 0x586ba8121ae3 <unknown>\n#6 0x586ba81213f1 <unknown>\n#7 0x586ba80dbc27 <unknown>\n#8 0x586ba80daf3e <unknown>\n#9 0x586ba80dba11 <unknown>\n#10 0x586ba8871a3c <unknown>\n#11 0x586ba887027b <unknown>\n#12 0x586ba885af25 <unknown>\n#13 0x586ba8870eaa <unknown>\n#14 0x586ba88433e9 <unknown>\n#15 0x586ba8899758 <unknown>\n#16 0x586ba88998f5 <unknown>\n#17 0x586ba88ae922 <unknown>\n#18 0x752dc58abdeb <unknown>\n#19 0x752dc593f4dc <unknown>\n"
       ]
     },
     "client2": {
@@ -19,13 +19,13 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-13T13:44:14+00:00",
+      "last_check": "2026-12-13T14:54:50+00:00",
       "logs": [
-        "[13:43:40] Opening ICPPLUS home page...",
-        "[13:43:54] Selecting province 'Barcelona'...",
-        "[13:44:14] Monitor error: Message: \nStacktrace:\n#0 0x5e1e4b14308a <unknown>\n#1 0x5e1e4a936935 <unknown>\n#2 0x5e1e4a977dd1 <unknown>\n#3 0x5e1e4a977fc1 <unknown>\n#4 0x5e1e4a9b6464 <unknown>\n#5 0x5e1e4a9b4ae3 <unknown>\n#6 0x5e1e4a9b43f1 <unknown>\n#7 0x5e1e4a96ec27 <unknown>\n#8 0x5e1e4a96df3e <unknown>\n#9 0x5e1e4a96ea11 <unknown>\n#10 0x5e1e4b104a3c <unknown>\n#11 0x5e1e4b10327b <unknown>\n#12 0x5e1e4b0edf25 <unknown>\n#13 0x5e1e4b103eaa <unknown>\n#14 0x5e1e4b0d63e9 <unknown>\n#15 0x5e1e4b12c758 <unknown>\n#16 0x5e1e4b12c8f5 <unknown>\n#17 0x5e1e4b141922 <unknown>\n#18 0x7250d88abdeb <unknown>\n#19 0x7250d893f4dc <unknown>\n"
+        "[14:54:17] Opening ICPPLUS home page...",
+        "[14:54:30] Selecting province 'Barcelona'...",
+        "[14:54:50] Monitor error: Message: \nStacktrace:\n#0 0x58f6ede3908a <unknown>\n#1 0x58f6ed62c935 <unknown>\n#2 0x58f6ed66ddd1 <unknown>\n#3 0x58f6ed66dfc1 <unknown>\n#4 0x58f6ed6ac464 <unknown>\n#5 0x58f6ed6aaae3 <unknown>\n#6 0x58f6ed6aa3f1 <unknown>\n#7 0x58f6ed664c27 <unknown>\n#8 0x58f6ed663f3e <unknown>\n#9 0x58f6ed664a11 <unknown>\n#10 0x58f6eddfaa3c <unknown>\n#11 0x58f6eddf927b <unknown>\n#12 0x58f6edde3f25 <unknown>\n#13 0x58f6eddf9eaa <unknown>\n#14 0x58f6eddcc3e9 <unknown>\n#15 0x58f6ede22758 <unknown>\n#16 0x58f6ede228f5 <unknown>\n#17 0x58f6ede37922 <unknown>\n#18 0x7c58ffaabdeb <unknown>\n#19 0x7c58ffb3f4dc <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-12-13T13:44:17+00:00"
+  "last_run": "2026-12-13T14:54:52+00:00"
 }
